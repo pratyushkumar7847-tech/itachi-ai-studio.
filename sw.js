@@ -1,4 +1,4 @@
-const CACHE_NAME = 'itachi-ai-v114-modular31-cache';
+const CACHE_NAME = 'itachi-ai-v114-modal-fix-cache';
 const CDN_PRECACHE = [
   'https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.5.0/purify.min.js'
 ];
